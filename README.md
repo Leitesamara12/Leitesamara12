@@ -13,11 +13,11 @@
 
 ### 💜 Sobre mim
 
-- 🎓 Estudante de desenvolvimento, sempre buscando evoluir
-- 💻 Trabalhando com projetos que unem back-end e front-end
-- 🌱 Atualmente aprofundando conhecimentos em **Spring Boot** e **MySQL**
-- 🤝 Gosto de trabalhar em equipe usando **Scrum** e **Git/GitHub**
-- 👀 Interesse em novas tecnologias e boas práticas de código
+-  Estudante de desenvolvimento, sempre buscando evoluir
+-  Trabalhando com projetos que unem back-end e front-end
+-  Atualmente aprofundando conhecimentos em **Spring Boot** e **MySQL**
+-  Gosto de trabalhar em equipe usando **Scrum** e **Git/GitHub**
+-  Interesse em novas tecnologias e boas práticas de código
 
 ---
 
@@ -30,7 +30,7 @@
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+###  Tecnologias e Ferramentas
 
 <p align="left">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -47,13 +47,13 @@
 
 ### 📌 Projetos em destaque
 
-- 🏋️ **[Projeto-GymWeb](https://github.com/Leitesamara12/Projeto-GymWeb)** — Sistema de gestão de treinos para instrutores e alunos de academia (HTML, CSS, JavaScript, Spring Boot, MySQL)
-- 📚 **[cadastro-alunos](https://github.com/Leitesamara12/cadastro-alunos)** — Sistema de cadastro em Java
-- 📅 **[repositorio-eventos](https://github.com/Leitesamara12/repositorio-eventos)** — Projeto em HTML
+-  **[Projeto-GymWeb](https://github.com/Leitesamara12/Projeto-GymWeb)** — Sistema de gestão de treinos para instrutores e alunos de academia (HTML, CSS, JavaScript, Spring Boot, MySQL)
+-  **[cadastro-alunos](https://github.com/Leitesamara12/cadastro-alunos)** — Sistema de cadastro em Java
+-  **[repositorio-eventos](https://github.com/Leitesamara12/repositorio-eventos)** — Projeto em HTML
 
 ---
 
-### 📊 Estatísticas do GitHub
+###  Estatísticas do GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Leitesamara12&show_icons=true&theme=radical&hide_border=true&locale=pt-br"/>
